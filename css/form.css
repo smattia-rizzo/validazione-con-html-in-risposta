@@ -1,0 +1,29 @@
+html {
+    max-width: 1080px;
+    margin: auto;
+}
+
+h1 {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+
+label, button {
+    display: block;
+    margin: 16px auto;
+    text-align: center;
+}
+
+input{
+    padding: 4px;
+    border-radius: 8px;
+}
+
+button {
+    padding: 4px;
+    border-radius: 8px;
+    background-color: blue;
+    color: white;
+    width: 33%;
+}

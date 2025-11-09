@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it-IT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sito con form con html</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <h1>Sito con form con messaggio di errore</h1>
+    <form action="/invia" method="get">
+        <fieldset>
+            <legend>Dati anagrafici</legend>
+            <label for="nome">Nome: <input type="text" name="nome" id="nome"></label>
+            <label for="cognom">Cognome: <input type="text" name="cognome" id="cognome"></label>
+            <label for="email">Email: <input type="email" name="email" id="email"></label>
+            <label for="data">Data di nascita: <input type="date" name="data" id="data"></label>
+            <label for="genere">Seleziona il genere</label>
+
+            <!--Serie di di radio button-->
+            <div class="radio">
+                <label for="maschile"><input type="radio" name="genere" id="maschile" value="maschile">Maschile</label>
+                <label for="femminile"><input type="radio" name="genere" id="femminile" value="femminile">Femminile</label>
+                <label for="altro"><input type="radio" name="genere" id="altro" value="altro">Altro</label>
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>Password personale</legend>
+            <input type="password" name="password" id="password">
+        </fieldset>
+        <fieldset>
+            <legend>Dati Personali</legend>
+            <label for="patenti">Seleziona le patenti possedute:</label>
+
+            <!--Serie di checkbox-->
+            <div class="checkbox">
+                <label for="macchina"><input type="checkbox" name="patenti" id="macchina" value="macchina">Patente A (moto)</label>
+                <label for="moto"><input type="checkbox" name="patenti" id="moto" value="moto">Patente B (macchina)</label>
+                <label for="barca"><input type="checkbox" name="patenti" id="barca" value="barca">Patente C (camion)</label>
+            </div>
+            <label for="scuola">Scuola superiore frequentata:</label>
+            <select name="scuola" id="scuola">
+                <option value="liceo" selected>Liceo</option>
+                <option value="istituto_tecnico">Istituto tecnico</option>
+                <option value="istituto_professionale">Istituto professionale</option>
+                <option value="altro">Altro</option>
+            </select>
+            <label for="commenti">Inserisci qui i tuoi commenti:</label>
+            <textarea name="commenti" id="commenti" rows="4" cols="50"></textarea>
+            <label for="immagine">Carica la tua immagine profilo (.png, .jpeg, .jpg): <input type="file" name="immagine" id="immagine"></label>
+
+        </fieldset>
+        <input type="submit" value="Invia">
+    </form>
+</body>
+</html>
